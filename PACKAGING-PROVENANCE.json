@@ -1,0 +1,15 @@
+{
+  "authorship": "Original local Materie packaging/text with AI assistance",
+  "canonical_stem": "villager-names-trade-cycling-compat-1.0.1",
+  "canonical_title": "Villager Names Trade Cycling Compat",
+  "date": "2026-11-30",
+  "installed": false,
+  "license_scope": "Existing local LICENSE scope; retained file-specific upstream notices control",
+  "parent_archives": {
+    "monocreate-trade-offset-1.0.1-source.zip": "bd369d374ad90ee3035bc5af66c697361b12e2d908ab1cf6400c901a94ea73d9",
+    "monocreate-trade-offset-1.0.1.jar": "857e014e51071033d6ede5248e10b7eeea8ff5c0241aa414cc98cc3472fc5c07"
+  },
+  "published": false,
+  "runtime_acceptance": "NOT TESTED ON THESE BYTES",
+  "scope": "Packaging/display/source curation only; not a gameplay or dependency change"
+}

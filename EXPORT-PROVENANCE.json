@@ -1,0 +1,15 @@
+{
+  "authorship": "Portable packaging/docs/tests locally authored with AI assistance, 2026-11-24; local LICENSE scope.",
+  "baseline_artifact": "monocreate-trade-offset-1.0.1.jar",
+  "baseline_sha256": "4e18795af5648c3975e832806db1993af33d8637a2862d8c47a2a4d0c47f3418",
+  "scope": "Existing production Java and nonclass runtime payload unchanged. Generated local outputs are now editable preferred source. Existing notices retain their scoped grants.",
+  "upstream_resources": "No newly copied upstream resource bodies.",
+  "baseline_entry_sha256": {
+    "META-INF/MANIFEST.MF": "172b7aa6ab69ed805e5a9b5bbdbc6e770091086734509d44117852fc10592f6b",
+    "META-INF/LICENSE": "399926e4ac645acfb198c0a4c3aac55879f039da84b1ebf499cb788eea036da0",
+    "META-INF/PROVENANCE.md": "0f257de617c558d811c2173468a7f9a4ec49b398178854021016c00b7ea951ad",
+    "local/monocreate/tradeoffset/OffsetConfig.class": "1df6bb8b70209e1971801bf7bb2b1fd101a7f22f75651e6878d312a29fdfa0fc",
+    "local/monocreate/tradeoffset/TradeCyclingOffset.class": "bb6f74084417482b5988e0928b8a39f6feafd807c1f3d667925c990761d0dbc4",
+    "META-INF/neoforge.mods.toml": "0602e683fa90484a1480965947ec78ef38a827dceea65fa543c302a1b19a892f"
+  }
+}

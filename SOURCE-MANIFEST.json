@@ -1,0 +1,62 @@
+{
+  "contracts": {},
+  "java_files": [
+    "src/main/java/local/monocreate/tradeoffset/OffsetConfig.java",
+    "src/main/java/local/monocreate/tradeoffset/TradeCyclingOffset.java"
+  ],
+  "java_tests": [
+    {
+      "args": [
+        "{output}"
+      ],
+      "main": "local.monocreate.tradeoffset.OffsetConfigTest",
+      "sources": [
+        "tests/OffsetConfigTest.java"
+      ]
+    }
+  ],
+  "name": "villager-names-trade-cycling-compat-1.0.1",
+  "resources": [
+    {
+      "archive": "META-INF/MANIFEST.MF",
+      "sha256": "172b7aa6ab69ed805e5a9b5bbdbc6e770091086734509d44117852fc10592f6b",
+      "source": "src/main/resources/META-INF/MANIFEST.MF"
+    },
+    {
+      "archive": "META-INF/LICENSE",
+      "sha256": "399926e4ac645acfb198c0a4c3aac55879f039da84b1ebf499cb788eea036da0",
+      "source": "LICENSE"
+    },
+    {
+      "archive": "META-INF/PROVENANCE.md",
+      "sha256": "0f257de617c558d811c2173468a7f9a4ec49b398178854021016c00b7ea951ad",
+      "source": "PROVENANCE.md"
+    },
+    {
+      "archive": "META-INF/neoforge.mods.toml",
+      "sha256": "8ff406a209f9b99132f08da7106964d4e599d9b800a83d75302977feae042fc1",
+      "source": "src/main/resources/META-INF/neoforge.mods.toml"
+    },
+    {
+      "archive": "META-INF/PACKAGING-PROVENANCE.json",
+      "sha256": "5b2551939e08158098027788758d316833ff3119ee73f051b838db56b83222fc",
+      "source": "PACKAGING-PROVENANCE.json"
+    }
+  ],
+  "source_files": [
+    "BUILD-DEPENDENCIES.json",
+    "EXPORT-PROVENANCE.json",
+    "LICENSE",
+    "PROVENANCE.md",
+    "README.md",
+    "SOURCE-MANIFEST.json",
+    "build.py",
+    "src/main/java/local/monocreate/tradeoffset/OffsetConfig.java",
+    "src/main/java/local/monocreate/tradeoffset/TradeCyclingOffset.java",
+    "src/main/resources/META-INF/MANIFEST.MF",
+    "src/main/resources/META-INF/neoforge.mods.toml",
+    "test_portable.py",
+    "tests/OffsetConfigTest.java",
+    "PACKAGING-PROVENANCE.json"
+  ]
+}
